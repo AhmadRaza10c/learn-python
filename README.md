@@ -23,8 +23,8 @@ I started learning Python on **December 2026** by following a structured 12-hour
 | Operators | Done |
 | Conditional Statements (`if`, `elif`, `else`) | Done |
 | `for` Loops | Done |
-| `while` Loops | In progress |
-| Functions | Upcoming |
+| `while` Loops | Done |
+| Functions | In progress |
 | Data Structures (List, Tuple, Set, Dictionary) | Upcoming |
 | Exception Handling | Upcoming |
 | File Handling | Upcoming |
